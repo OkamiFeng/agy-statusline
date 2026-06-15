@@ -12,6 +12,8 @@
 
 [English](README.md)
 
+> **仓库地址：** [github.com/OkamiFeng/agy-statusline](https://github.com/OkamiFeng/agy-statusline)
+
 </div>
 
 ---
@@ -91,7 +93,7 @@
 也可以使用内置的安装脚本，它会自动复制文件并修改 `settings.json`：
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/agy-statusline.git
+git clone https://github.com/OkamiFeng/agy-statusline.git
 cd agy-statusline
 .\install.ps1
 ```

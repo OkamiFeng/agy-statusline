@@ -12,6 +12,8 @@
 
 [中文文档](README.zh.md)
 
+> **Repository:** [github.com/OkamiFeng/agy-statusline](https://github.com/OkamiFeng/agy-statusline)
+
 </div>
 
 ---
@@ -91,7 +93,7 @@ Quit and relaunch the CLI. The statusline will appear at the bottom of the termi
 Alternatively, run the included installer script which copies the file and patches `settings.json` automatically:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/agy-statusline.git
+git clone https://github.com/OkamiFeng/agy-statusline.git
 cd agy-statusline
 .\install.ps1
 ```
